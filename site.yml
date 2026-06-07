@@ -1,0 +1,7 @@
+---
+- name: Apply Enterprise Baselines across RHEL Cluster
+  hosts: webservers
+  become: yes
+  roles:
+    - rhel_baseline
+    - nginx_web
